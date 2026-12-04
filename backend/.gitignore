@@ -1,0 +1,5 @@
+node_modules/
+.env
+.mcp-oauth.enc
+.mcp-oauth.enc.tmp
+*.log
